@@ -9,4 +9,4 @@
     TODO
 
 #### Play with it at
-    https://malulleybovo.github.io/Symbol_Art_Editor/
+    [Symbol Art Editor Online](https://malulleybovo.github.io/Symbol_Art_Editor/)
