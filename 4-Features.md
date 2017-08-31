@@ -28,4 +28,4 @@
     - Show/Hide List of Available Sounds and Pick the One You Desire
     - Play Button to Test the Sound
 - Hold *Space Bar* to View Which Symbol is Currently Selected (Desktop only)
-- (Upcoming) Upload an Image to Serve as Overlay to Guide You in Making Art
+- Upload an Image to Serve as Overlay to Guide You in Making Art
