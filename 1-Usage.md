@@ -5,19 +5,20 @@
 - *Drag* Layer or Group *Clicked* (*Tapped*) into Another Spot in Layer Manager to Change Position (Layer Priority) of Symbol (Desktop only)
 - Pick Layer/Group to Move and Select Where to Move It to by *Right Clicking* on the Layer/Group and Selecting the Respective Option in the Menu
 - *Click* (*Tap*) a Layer on Layer Manager to Enable Editing It Through the Edit Buttons Around the Symbol and also Display the Layer Controller and the Color Picker
-    - *Drag* Buttons that are Around the Symbol to Perform the Action their Icon Represents
-    - *Drag* the Symbol to Move it Across the Canvas
-    - *Click* (*Tap*) the Color Picker at the Bottom Right Corner to Change the Color of the Symbol Selected
-    - Press and Hold *Space Bar* to Highlight Which Layer is Currently Being Edited (Desktop only)
+- *Drag* Buttons that are Around the Symbol to Perform the Action their Icon Represents
+- *Drag* the Symbol to Move it Across the Canvas
+- *Click* (*Tap*) the Color Picker at the Bottom Right Corner to Change the Color of the Symbol Selected
+- Press and Hold *Space Bar* to Highlight Which Layer is Currently Being Edited (Desktop only)
 - *Click* (*Tap*) a Group on Layer Manager to Enable Editing It
-    - Drag the Group of Symbols Selected to Move All the Contained Symbols Across Image
+- Drag the Group of Symbols Selected to Move All the Contained Symbols Across Image
 - Use *Mouse Wheel* and *Middle Click and Hold* (*Pinch and Zoom*) for Zooming In/Out and Panning Through the Editor
 - *Click* (*Tap*, or press Ctrl+Z, Ctrl+Y) the Toolbar Option with the Back and Forward Icons to Undo/Redo (Respectively) Changes Made to the Symbol Art (Can Revert a Maximum of 100 Changes)
 - *Click* (*Tap*) the Toolbar Option with the Eyeball Icon to Hide the Interface of any Selected Layer to Have a Nice Clean View of the Artwork
 - *Click* (*Tap*) the Toolbar Option with the Musical Note to Show the Sound Manager Menu
-    - List Icon in Menu Shows/Hides the List of Available Sounds
-    - Volume Icon in Menu Plays the Currently Selected Sound
+- List Icon in Menu Shows/Hides the List of Available Sounds
+- Volume Icon in Menu Plays the Currently Selected Sound
 - *Click* (*Tap*) the Toolbar Option with the Picture Icon to Upload an Overlay Image to Guide Your Creation
+- *Click* (*Tap*) the Toolbar Option with the Image File Icon to Save Your Creation as an Image File (PNG)
 - Hold *I* Key on Keyboard to Toggle Transparency of Overlay Image Between Full Opaque and the Selected Transparency for Quick Comparisons While Working
 - *Click* (*Tap*, or press Ctrl+S) the Toolbar Option with the Download Icon to Save Your Work (Due to Restriction, in iOs, this Feature will Result in Opening a New Tab with the Contents of the *.saml* File Representing Your Work)
 - If the Toolbar Does Not Display All Tools, Swipe Left or Right to Display Move Tools
