@@ -9,3 +9,5 @@
 - [DatGUI](https://github.com/dataarts/dat.gui): For becoming the skeleton of the layer controller.
 - [perfect-scrollbar](https://github.com/noraesae/perfect-scrollbar): For providing a beautiful scrollbar to override the default
 - [Font Awesome](http://fontawesome.io/): For providing the great variety of icons used in the application.
+- [canvas-toBlob.js](https://github.com/eligrey/canvas-toBlob.js): For providing cross-browser canvas.toBlob() implementation used for saving Symbol Art as image file.
+- [Blob.js](https://github.com/eligrey/Blob.js): For providing cross-browser Blob implementation used for saving Symbol Art as image file.
