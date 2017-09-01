@@ -1,31 +1,32 @@
 - Touch Screen Support ! ! !
 - Saving Your Creation to *.saml* Format by Clicking the Download Button on the Toolbar at the Bottom of the Editor
 - Loading *.saml* Saved from this Application or from the lacking [Symbol Art Editor](http://www.pso-world.com/forums/showthread.php?215777-Symbol-Art-Editor-EN-Version) available in www.pso-world.com
-    - *note:* I have not managed to understand how *.sar* files are formatted (binary file? encrypted?), so no *.sar* support until then unfortunately
+- *note:* I have not managed to understand how *.sar* files are formatted (binary file? encrypted?), so no *.sar* support until then unfortunately
 - Undo / Redo Changes Made (Add, Rename, Move, or Remove Layer/Group; Any Sort of Symbol Reshaping; Changes in Symbol Color)
 - Layer Manager to Organize and Facilitate Your Workflow
-    - Drag and Drop Layer/Group to Change Layer Priority
-    - (below features can be accessed via context menu opened by right-click, tap and hold, or swipe right)
-    - Add Layer (New Symbol)
-    - Add Group of Symbols
-    - Pick Selected Layer/Group by Clicking (Tapping)
-    - Delete Layer/Group
-    - Rename Layer/Group
-    - Copy / Paste Layers and Groups of Symbols
+- Drag and Drop Layer/Group to Change Layer Priority
+- (below features can be accessed via context menu opened by right-click, tap and hold, or swipe right)
+- Add Layer (New Symbol)
+- Add Group of Symbols
+- Pick Selected Layer/Group by Clicking (Tapping)
+- Delete Layer/Group
+- Rename Layer/Group
+- Copy / Paste Layers and Groups of Symbols
 - Symbol Edit Box to Manipulate the Symbol
-    - Drag to Move Symbol Around
-    - Stretch Symbol (Diagonally or by Side) using Respective Draggable Buttons on Screen
-    - Resize Symbol using Respective Draggable Button on Screen
-    - Rotate Symbol using Respective Draggable Button on Screen
+- Drag to Move Symbol Around
+- Stretch Symbol (Diagonally or by Side) using Respective Draggable Buttons on Screen
+- Resize Symbol using Respective Draggable Button on Screen
+- Rotate Symbol using Respective Draggable Button on Screen
 - Layer Controller on Top Right Corner of Screen
-    - Pick from a Huge Selection of Symbols
-    - Flip Symbol Horizontally and/or Vertically
-    - Perform Fine Changes in the Position of the Symbol Selected
-    - Apply Transparency to Symbols
+- Pick from a Huge Selection of Symbols
+- Flip Symbol Horizontally and/or Vertically
+- Perform Fine Changes in the Position of the Symbol Selected
+- Apply Transparency to Symbols
 - Recolor Symbols with a Dedicated Color Picker
-    - Colors Used are Saved Inside the Picker for Convenience
+- Colors Used are Saved Inside the Picker for Convenience
 - Symbol Art Sound Effect Manager on Center Bottom of Screen
-    - Show/Hide List of Available Sounds and Pick the One You Desire
-    - Play Button to Test the Sound
+- Show/Hide List of Available Sounds and Pick the One You Desire
+- Play Button to Test the Sound
 - Hold *Space Bar* to View Which Symbol is Currently Selected (Desktop only)
 - Upload an Image to Serve as Overlay to Guide You in Making Art
+- Save Creation as Image File (PNG).
