@@ -1,5 +1,5 @@
 ## Visual Guide
-#### GIFs explaining how to use the editor
+#### GIFs explaining how to use the editor:
 - [Feature Guide Part 1](https://github.com/malulleybovo/SymbolArtEditorOnline/wiki/1.1-Features-Part-1)
 - [Feature Guide Part 2](https://github.com/malulleybovo/SymbolArtEditorOnline/wiki/1.2-Features-Part-2)
 - [Feature Guide Part 3](https://github.com/malulleybovo/SymbolArtEditorOnline/wiki/1.3-Features-Part-3)
