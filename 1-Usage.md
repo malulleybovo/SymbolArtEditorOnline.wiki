@@ -1,3 +1,7 @@
+[[https://github.com/malulleybovo/SymbolArtEditorOnline/tree/master/res/walkthrough/welcome.gif]]
+
+
+
 - *Click* (*Tap*, or Press ENTER) the Plus Icon on Landing Screen to Create a Symbol Art from Scratch
 - *Click* (*Tap*, or Press CTRL+ENTER) the Upload Icon to Select a Valid *.saml* File and Continue Working on an Existing Symbol Art (Works on Both Desktop and Mobile Devices)
 - *Click* (*Tap*, or Press ENTER) Top Left List Icon on Editor to Show/Hide the Layer Manager
