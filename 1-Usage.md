@@ -1,89 +1,12 @@
 ## Visual Guide
-<div align="center">
-<table align="center">
+#### GIFs explaining how to use the editor
+- [Feature Guide Part 1](https://github.com/malulleybovo/SymbolArtEditorOnline/wiki/1.1-Features-Part-1)
+- [Feature Guide Part 2](https://github.com/malulleybovo/SymbolArtEditorOnline/wiki/1.2-Features-Part-2)
+- [Feature Guide Part 3](https://github.com/malulleybovo/SymbolArtEditorOnline/wiki/1.3-Features-Part-3)
+- [Feature Guide Part 4](https://github.com/malulleybovo/SymbolArtEditorOnline/wiki/1.4-Features-Part-4)
+#### Ready to Make Artwork? Start Using [*Symbol Art Editor Online*](https://malulleybovo.github.io/SymbolArtEditorOnline/)
 
-<tbody align="center">
-<tr align="center">
-<td>Start New</td><td>Load Symbol Art</td><td>Add Symbol/Group</td><td>Add and Edit</td>
-</tr>
-
-<tr align="center">
-<td>
-<img src="https://github.com/malulleybovo/SymbolArtEditorOnline/blob/master/res/walkthrough/welcome.gif" width="200" height="358" />
-</td>
-<td>
-<img src="https://github.com/malulleybovo/SymbolArtEditorOnline/blob/master/res/walkthrough/loadSAML.gif" width="200" height="358" />
-</td>
-<td>
-<img src="https://github.com/malulleybovo/SymbolArtEditorOnline/blob/master/res/walkthrough/addSymbolAndGroup.gif" width="200" height="358" />
-</td>
-<td>
-<img src="https://github.com/malulleybovo/SymbolArtEditorOnline/blob/master/res/walkthrough/addAndEditSymbol.gif" width="200" height="358" />
-</td>
-</tr>
-
-<tr align="center">
-<td>Edit Symbol</td><td>Rename</td><td>Move Layer/Group</td><td>Undo/Redo</td>
-</tr>
-
-<tr align="center">
-<td>
-<img src="https://github.com/malulleybovo/SymbolArtEditorOnline/blob/master/res/walkthrough/editSymbol.gif" width="200" height="358" />
-</td>
-<td>
-<img src="https://github.com/malulleybovo/SymbolArtEditorOnline/blob/master/res/walkthrough/rename.gif" width="200" height="358" />
-</td>
-<td>
-<img src="https://github.com/malulleybovo/SymbolArtEditorOnline/blob/master/res/walkthrough/moveLayersAndGroups.gif" width="200" height="358" />
-</td>
-<td>
-<img src="https://github.com/malulleybovo/SymbolArtEditorOnline/blob/master/res/walkthrough/undoRedo.gif" width="200" height="358" />
-</td>
-</tr>
-
-<tr align="center">
-<td>Copy and Paste</td><td>Hide and Show</td><td>Highlight Symbol/Group</td><td>Pan and Zoom</td>
-</tr>
-
-<tr align="center">
-<td>
-<img src="https://github.com/malulleybovo/SymbolArtEditorOnline/blob/master/res/walkthrough/copyPaste.gif" width="200" height="358" />
-</td>
-<td>
-<img src="https://github.com/malulleybovo/SymbolArtEditorOnline/blob/master/res/walkthrough/hideShow.gif" width="200" height="358" />
-</td>
-<td>
-<img src="https://github.com/malulleybovo/SymbolArtEditorOnline/blob/master/res/walkthrough/highlight.gif" width="200" height="358" />
-</td>
-<td>
-<img src="https://github.com/malulleybovo/SymbolArtEditorOnline/blob/master/res/walkthrough/panAndZoom.gif" width="200" height="358" />
-</td>
-</tr>
-
-<tr align="center">
-<td>Overlay Image</td><td>Sound Effect</td><td>Swipe Toolbar</td><td>Saving</td>
-</tr>
-
-<tr align="center">
-<td>
-<img src="https://github.com/malulleybovo/SymbolArtEditorOnline/blob/master/res/walkthrough/imageOverlay.gif" width="200" height="358" />
-</td>
-<td>
-<img src="https://github.com/malulleybovo/SymbolArtEditorOnline/blob/master/res/walkthrough/soundEffect.gif" width="200" height="358" />
-</td>
-<td>
-<img src="https://github.com/malulleybovo/SymbolArtEditorOnline/blob/master/res/walkthrough/toolbarSwipe.gif" width="200" height="358" />
-</td>
-<td>
-<img src="https://github.com/malulleybovo/SymbolArtEditorOnline/blob/master/res/walkthrough/saving.gif" width="200" height="358" />
-</td>
-</tr>
-
-</tbody>
-
-</table>
-</div>
-
+----
 ## Description
 - *Click* (*Tap*, or Press ENTER) the Plus Icon on Landing Screen to Create a Symbol Art from Scratch
 - *Click* (*Tap*, or Press CTRL+ENTER) the Upload Icon to Select a Valid *.saml* File and Continue Working on an Existing Symbol Art (Works on Both Desktop and Mobile Devices)
