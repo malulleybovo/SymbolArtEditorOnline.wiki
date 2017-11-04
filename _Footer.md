@@ -1,1 +1,0 @@
-*GIFs based on version 1.2.3*
