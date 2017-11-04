@@ -14,5 +14,5 @@ Symbol Art Editor Online is a browser vector-based image editor used to produce 
 
 ##### Tell me your ideas if you think about an extra feature I have not thought about already. Also, if you have knowledge about how *.sar* files are formatted, please enlighten me so I can add support for it.
 
-#### Unsure how to use it? [*Check out the visual guide here.*](https://github.com/malulleybovo/SymbolArtEditorOnline/wiki/1-Usage)
+### Unsure how to use it? [*Check out the visual guide here.*](https://github.com/malulleybovo/SymbolArtEditorOnline/wiki/1-Usage)
 </div>
