@@ -1,7 +1,8 @@
 #### Ready to Make Artwork? Start Using [*Symbol Art Editor Online*](https://malulleybovo.github.io/SymbolArtEditorOnline/)
 - Touch Screen Support ! ! !
 - Saving Your Creation to *.saml* Format by Clicking the Download Button on the Toolbar at the Bottom of the Editor
-- Loading *.saml* Saved from this Application or from the lacking [Symbol Art Editor](http://www.pso-world.com/forums/showthread.php?215777-Symbol-Art-Editor-EN-Version) available in www.pso-world.com
+- Loading *.sar* Symbol Art Files Saved in PSO2 or the lacking [Symbol Art Editor](http://www.pso-world.com/forums/showthread.php?215777-Symbol-Art-Editor-EN-Version) available in www.pso-world.com
+- Loading *.saml* Project Files Saved in this Application or from the lacking [Symbol Art Editor](http://www.pso-world.com/forums/showthread.php?215777-Symbol-Art-Editor-EN-Version) available in www.pso-world.com
 - *note:* I have not managed to understand how *.sar* files are formatted (binary file? encrypted?), so no *.sar* support until then unfortunately
 - Undo / Redo Changes Made (Add, Rename, Move, or Remove Layer/Group; Any Sort of Symbol Reshaping; Changes in Symbol Color)
 - Layer Manager to Organize and Facilitate Your Workflow
