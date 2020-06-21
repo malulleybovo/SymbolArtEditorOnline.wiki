@@ -1,7 +1,9 @@
 ## About
 Symbol Arts are a type of image different from the common ones seen on the web like JPEGs and PNGs. They are composed of symbols (squares, triangles, circles, etc.) instead of pixels. This makes it a bit more challenging to create art since you will be moving symbols around to create images as opposed to using brush strokes like in photoshop and similar tools.
+
 This editor contains an overlay image feature to guide you where to place, how to stretch, and which colors to use for each of your symbols in order to recreate the image you chose using symbols instead. Note that the overlay image is a tool to help you, but it is not part of the art you are creating.
 Throughout the usage of the app, you will mainly find yourself adding symbols, changing shapes and colors, as well as dragging symbols across the list of symbols in the left side menu. It takes a bit of practice, but the editor was designed to greatly reduce the effort you need to make nice Symbols Arts.
+
 Once you are done, do not forget to save! Use the SAML download option to save the overlay image placement and the groups of symbols you created so that you can continue working on it later.
 
 ## Visual Guide
