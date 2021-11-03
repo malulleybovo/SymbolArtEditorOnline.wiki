@@ -1,34 +1,10 @@
-#### Ready to Make Artwork? Start Using [*Symbol Art Editor Online*](https://malulleybovo.github.io/SymbolArtEditorOnline/)
-- Touch Screen Support ! ! !
-- Saving Your Creation to *.saml* Format by Clicking the Download Button on the Toolbar at the Bottom of the Editor
-- Loading *.sar* Symbol Art Files Saved in PSO2 or the lacking [Symbol Art Editor](http://www.pso-world.com/forums/showthread.php?215777-Symbol-Art-Editor-EN-Version) available in www.pso-world.com
-- Loading *.saml* Project Files Saved in this Application or from the lacking [Symbol Art Editor](http://www.pso-world.com/forums/showthread.php?215777-Symbol-Art-Editor-EN-Version) available in www.pso-world.com
-- *note:* I have not managed to understand how *.sar* files are formatted (binary file? encrypted?), so no *.sar* support until then unfortunately
-- Undo / Redo Changes Made (Add, Rename, Move, or Remove Layer/Group; Any Sort of Symbol Reshaping; Changes in Symbol Color)
-- Layer Manager to Organize and Facilitate Your Workflow
-- Drag and Drop Layer/Group to Change Layer Priority
-- (below features can be accessed via context menu opened by right-click, tap and hold, or swipe right)
-- Add Layer (New Symbol)
-- Add Group of Symbols
-- Pick Selected Layer/Group by Clicking (Tapping)
-- Delete Layer/Group
-- Rename Layer/Group
-- Copy / Paste Layers and Groups of Symbols
-- Symbol Edit Box to Manipulate the Symbol
-- Drag to Move Symbol Around
-- Stretch Symbol (Diagonally or by Side) using Respective Draggable Buttons on Screen
-- Resize Symbol using Respective Draggable Button on Screen
-- Rotate Symbol using Respective Draggable Button on Screen
-- Layer Controller on Top Right Corner of Screen
-- Pick from a Huge Selection of Symbols
-- Flip Symbol Horizontally and/or Vertically
-- Perform Fine Changes in the Position of the Symbol Selected
-- Apply Transparency to Symbols
-- Recolor Symbols with a Dedicated Color Picker
-- Colors Used are Saved Inside the Picker for Convenience
-- Symbol Art Sound Effect Manager on Center Bottom of Screen
-- Show/Hide List of Available Sounds and Pick the One You Desire
-- Play Button to Test the Sound
-- Hold *Space Bar* to View Which Symbol is Currently Selected (Desktop only)
-- Upload an Image to Serve as Overlay to Guide You in Making Art
-- Save Creation as Image File (PNG).
+## About
+Symbol Art is a type of image different from the common ones seen on the web like JPEGs and PNGs. They are composed of symbols (squares, triangles, circles, etc.) instead of pixels. This makes it a bit more challenging to create art since you will be moving symbols around to create images as opposed to using brush strokes like in photoshop and similar tools.
+
+This editor contains a helper image feature to use as guidance to place know where to place which symbol where and what colors to use in order to recreate the image you chose using symbols instead. Note that the helper image is a tool to help you, but **it is not part of the art you are creating**.
+
+Throughout the usage of the app, you will mainly find yourself adding symbols, changing shapes and colors, as well as moving layers of symbols in the side view of the symbol art to change viewing priority. It takes a bit of practice, but the editor was designed to greatly reduce the effort you need to make nice Symbols Arts or tweak existing ones.
+
+Once you are done, do not forget to save! Use the button in the top left dropdown menu to open the project settings screen and save your project as SAML (if you want to save your project to work on later), or SAR (if you want to import the file in PSO2).
+
+## [Tutorial](https://github.com/malulleybovo/SymbolArtEditorOnline/wiki/Tutorial)
