@@ -1,0 +1,4 @@
+1. Open the project settings screen via top left dropdown menu.
+2. Select the option in the project settings screen to EXPORT SAR and save the .sar file.
+3. Move the .sar file downloaded into the game folder `path/to/directory/SEGA/PHANTASYSTARONLINE2/symbolarts/user/import/`. This "import" folder is where the game looks up symbols arts to import. (path/to/directory/ is usually user/Documents/).
+4. In game, open the Symbol Arts menu, select the *Import* tab, and select the button saying "import." The game will load the Symbol Arts in the "import" folder and then you will be able to save your Symbol Art into your character's Symbol Art list.
