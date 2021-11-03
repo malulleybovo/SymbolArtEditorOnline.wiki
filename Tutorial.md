@@ -103,4 +103,4 @@
 
 </table>
 </div>
-GIFs based on version 1.2.3
+Based on version 2.0.0
