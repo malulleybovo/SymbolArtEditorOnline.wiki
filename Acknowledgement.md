@@ -1,0 +1,4 @@
+- [Three.js](https://github.com/mrdoob/three.js/) - Responsible for rendering the image.
+- [Troika-three-text](https://github.com/protectwise/troika) - Responsible for rendering text.
+- [jQuery](https://jquery.com/) - Responsible for DOM manipulation.
+- [Font Awesome](https://fontawesome.com) - Responsible for buttons and icons.
