@@ -6,10 +6,11 @@
 
 There are 3 modes in the application.
 
-The first, side view mode (top button in image), lets you add/move/remove layers in the Symbol Art.
-<br>The second, front view mode (bottom left button in image), lets you change position/color/shape of symbols in the Symbol Art.
-<br>And the last, helper image mode (bottom right button in image), lets you add/setup/remove a helper image to use as template for making a new Symbol Art.
+The first, **side view mode** (top button in image), lets you add/move/remove layers in the Symbol Art.
+<br>The second, **front view mode** (bottom left button in image), lets you change position/color/shape of symbols in the Symbol Art.
+<br>And the last, **helper image mode** (bottom right button in image), lets you add/setup/remove a helper image to use as template for making a new Symbol Art.
 <br>Note that the helper image is **not** part of the Symbol Art.
+<br>**Helper image mode** is accessed via **picture** button in the top left drop-down menu.
 <br>Keyboard shortcut (toggles between the first two modes): **SPACE**
 
 <br><br>
