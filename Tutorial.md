@@ -155,4 +155,6 @@ In **front view mode**, symbols can be selected without leaving **front view mod
 <br><br>
 Based on version 2.0.0
 
+© 2021 malulleybovo
+
 </div>
