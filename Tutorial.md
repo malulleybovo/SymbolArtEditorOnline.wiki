@@ -1,5 +1,7 @@
 <div align="center">
 
+# WELCOME TO SYMBOL ART EDITOR
+
 <img src="https://github.com/malulleybovo/SymbolArtEditorOnline/blob/master/documentation/walkthrough/viewModeButtons.png" width="200" height="200" />
 
 There are 3 modes in the application.
