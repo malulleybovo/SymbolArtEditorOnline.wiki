@@ -27,6 +27,19 @@ The views (UIViews) maintain all user interface elements displayed in the DOM. S
 
 <img src="https://github.com/malulleybovo/SymbolArtEditorOnline/blob/master/documentation/flow.png" width="360" height="318" />
 
-TODO
+Any change in the application state starts from some user interaction.
+
+If the interaction causes a change in the history state via an undo or a redo, the application always updates the symbol model with a snapshot of itself from the new time frame and as a result, updates the application layout to reflect the updated model.
+
+If the interaction causes some other change in state, one of two things can happen.
+
+If the interaction is a type of editing mechanic, the symbol model gets updated first, then the application layout gets updated to reflect the updated model.
+
+If the interaction purely changes the viewing of the application, only the application layout get updated.
+
+<br><br>
+Based on v2.0.0
+
+© 2021 malulleybovo
 
 </div>
