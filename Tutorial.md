@@ -147,7 +147,10 @@ Symbols, containers, and the helper image, when selected, will show buttons arou
 
 <img src="https://github.com/malulleybovo/SymbolArtEditorOnline/blob/master/documentation/walkthrough/raycastingSymbol.png" width="200" height="200" />
 
+In **front view mode**, symbols can be selected without leaving **front view mode** by tap and holding directly above a symbol.
+<br>The symbol with center closest to the tap location will be selected, so make sure to tap as close to the symbol center as possible.
 
+<br><br>
+Based on version 2.0.0
 
 </div>
-Based on version 2.0.0
