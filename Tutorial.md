@@ -71,9 +71,9 @@ Tap the **color palette** button to open the color picker.
 <img src="https://github.com/malulleybovo/SymbolArtEditorOnline/blob/master/documentation/walkthrough/symbolModeColorPicker.png" width="400" height="160" />
 
 With the color picker open, a plethora of things can be done to change symbol colors.
-<br>Use the **color wheel** in the center to change the color hue (moving around the circle) and brightness (moving towards the center of the circle).
+<br>Use the **color wheel** in the center to change the color hue (moving around the circle) and saturation (moving towards the center of the circle).
 <br>Use the **#** text field to type in the full color HEX.
-<br>Use the **brush** slider to change color saturation.
+<br>Use the **brush** slider to change color brightness.
 <br>Use the **opacity** slider to change color transparency.
 <br>Tap the **swatchbook** button to lookup and select colors used in the Symbol Art **AND** in the helper image.
 
@@ -87,12 +87,12 @@ If you open the color picker while selecting a container of symbols, you will no
 <img src="https://github.com/malulleybovo/SymbolArtEditorOnline/blob/master/documentation/walkthrough/symbolModeEastButton.png" width="200" height="200" />
 
 Tap the **eyeball** button to enable/disable **focus**.
+<br>**Focus** is enabled whenever this button in highlighted in orange.
 <br>This option is only enabled if something is currently selected (tiny round white buttons shown around the selection).
 
 <img src="https://github.com/malulleybovo/SymbolArtEditorOnline/blob/master/documentation/walkthrough/symbolModeFocusSelection.png" width="240" height="142" />
 
 **Focus** highlights the current selection, making it easier to spot in the Symbol Art.
-<br>**Focus** is enabled whenever this button in highlighted in orange.
 <br>**Focus** is especially useful for editing symbols hidden behind other symbols.
 <br>Keyboard shortcut: **V**
 
@@ -109,11 +109,12 @@ Tap the gear button to open the helper image settings window.
 
 <img src="https://github.com/malulleybovo/SymbolArtEditorOnline/blob/master/documentation/walkthrough/helperImageModeSettings.png" width="200" height="182" />
 
-With the helper image settings window, you can do a few things.
+With the helper image settings window open, you can do a few things.
 <br>Use the **eyeball** switch to enable/disable **peek mode**. Keyboard shortcut: **B**
-<br>When **peek mode** is enabled, the helper image is brought to the front so you can double check if you Symbol Art is looking similar.
+<br>With **peek mode** enabled, the **gear** button will be highlighted in orange to indicate it.
+<br>When **peek mode** is enabled, the helper image is brought to the front fully opaque so you can double check if your Symbol Art is looking similar to the image.
 <br>Use the **green bucket** switch to enable/disable **green screen**. Keyboard shortcut: **G**
-<br>The **green screen** serves to make it easier to see some colors and it is **not* a part of the Symbol Art.
+<br>The **green screen** serves to make it easier to see some colors in the Symbol Art. But note that the green screen is **not** a part of the Symbol Art.
 <br>Use the **opacity** slider to change helper image transparency.
 
 <img src="https://github.com/malulleybovo/SymbolArtEditorOnline/blob/master/documentation/walkthrough/helperImageModeEastButton.png" width="200" height="200" />
@@ -145,8 +146,8 @@ Symbols, containers, and the helper image, when selected, will show buttons arou
 <br>The buttons on every corner of the symbol stretch its edges (unavailable for containers and the helper image).
 <br>The buttons on every side of the symbol/container stretch its sides (unavailable for the helper image).
 <br>The button in the center resizes the symbol/container/helper image.
-<br>The button above the symbol/container/helper image rotates its.
-<br>Note that the Symbol Art contains various limitation on symbol size (minimum and maximum) and canvas size (symbols cannot be placed too far). Any edits on symbols will be bound by those constraints, so some moments may be restricted.
+<br>The button above the symbol/container/helper image rotates it.
+<br>Note that the Symbol Art contains various limitations on symbol size (minimum and maximum) and canvas size (symbols cannot be placed too far). Any edits on symbols will be bound by those constraints, so some edits may be restricted.
 
 <img src="https://github.com/malulleybovo/SymbolArtEditorOnline/blob/master/documentation/walkthrough/raycastingSymbol.png" width="200" height="200" />
 
