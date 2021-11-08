@@ -1,3 +1,9 @@
+# MOTIVATION
+
+Symbol Art Editor emerged from the repetitiveness and lack of user-friendly mechanics in the original PSO2 editor, with the purpose of simplifying the creation process and make it more enjoyable.
+
+Version 2.0.0 is an overhaul of the legacy version 1. In its development lifecycle, product management practices were employed to define a clear value proposition and feature set based on the legacy version coupled with user feedback. Having defined those, they led to a complete redesign of the user interface focused on cleanliness and streamlined usage, run on a stable modular event-driven architecture. The end result is a product of thorough planning, reviewing, implementation, and testing. The effort was distributed over a couple of months using my spare time every now and then to sharpen up my skills in product management, web development, and computer graphics. The overhaul was completed in Oct 2021 after testing and now enables potential artists to create amazing images using the new version of the Symbol Art Editor.
+
 # CORE APPLICATION
 ## STRUCTURE
 Viewport
