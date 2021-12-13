@@ -1,7 +1,7 @@
 <div align="center">
 
 # Symbol Art Editor
-#### Version 2.0.0
+#### Version 2.0.1
 
 ## [Launch Application](https://malulleybovo.github.io/SymbolArtEditorOnline/)
 
