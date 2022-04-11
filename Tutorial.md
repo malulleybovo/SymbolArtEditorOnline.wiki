@@ -55,6 +55,8 @@ With layer deletion enabled, tap on any layer displayed in the side view mode (v
 <br><br>
 ## FRONT VIEW MODE
 
+Create new layers by holding **control key** and tapping. This will create a clone of whatever you have selected.
+
 <img src="https://github.com/malulleybovo/SymbolArtEditorOnline/blob/master/documentation/walkthrough/symbolModeNorthButton.png" width="200" height="200" />
 
 Tap the **symbols** button to open the symbol picker.
