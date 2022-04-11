@@ -38,7 +38,7 @@ If the interaction is a type of editing mechanic, the symbol model gets updated 
 If the interaction purely changes the viewing of the application, only the application layout get updated.
 
 <br><br>
-Based on v2.0.0
+Based on v2.2.0
 
 © 2021 malulleybovo
 
