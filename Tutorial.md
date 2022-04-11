@@ -160,7 +160,7 @@ In **front view mode**, symbols can be selected without leaving **front view mod
 <br>The symbol with center closest to the tap location will be selected, so make sure to tap as close to the symbol center as possible.
 
 <br><br>
-Based on version 2.0.0
+Based on version 2.2.0
 
 © 2021 malulleybovo
 
