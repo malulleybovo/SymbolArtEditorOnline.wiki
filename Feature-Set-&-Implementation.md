@@ -150,6 +150,6 @@ Canvas Structure (3D + Orthographic camera)
 - Peek at helper image
 
 <br><br>
-v2.0.0
+v2.2.0
 
 © 2021 malulleybovo
