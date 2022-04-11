@@ -39,6 +39,7 @@ Canvas Structure (3D + Orthographic camera)
 - Pan main view to move entire editor
 - Zoom in/out of 3D scene
 - Change application mode
+- Toggle between tap interaction modes (tap&hold or tap)
 - Undo and redo
 - Change audio settings
 - Toggle between Symbol Art and alliance flag
@@ -80,6 +81,7 @@ Canvas Structure (3D + Orthographic camera)
 - Action button to add new symbol into the stack
 - Action button to create container
 - Action button to delete selection
+- Layer picker listing name and symbol to rename, delete, search, and navigate through layers
 ## FEATURE SET
 - Drag drop symbols and containers to another part of the stack
 - Drag drop to select contiguous list of layers in the stack (similar to windows rectangle selection)
@@ -91,7 +93,11 @@ Canvas Structure (3D + Orthographic camera)
 - Hide/show symbols and containers
 - Highlight selected symbol/container
 - Rename container
-- Container picker listed by name
+- Rename layer via layer picker
+- Delete layer via layer picker
+- Search layer by name via layer picker
+- Navigate through layers via layer picker
+- Resize layer picker
 - Clone symbols and containers
 - Mini symbol art preview
 - Symbol and container usage count
@@ -110,6 +116,7 @@ Canvas Structure (3D + Orthographic camera)
 - Button on all corners of selection to stretch its corner
 - Button above the selection to rotate it
 - Button in the center of selection to resize it
+- Access to layer picker from layer mode
 ## FEATURE SET
 - Drag drop symbols and containers to another position of the image
 - Resize symbols and containers horizontally, vertically, and both
@@ -120,6 +127,8 @@ Canvas Structure (3D + Orthographic camera)
 - Compare Symbol Art to the helper image
 - Change opacity of symbols and containers
 - Select symbol by proximity
+- Clone selected layer
+- Create a new layer when nothing is selected
 
 
 # MODE - HELPER IMAGE MODE
