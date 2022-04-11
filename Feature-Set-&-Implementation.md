@@ -30,6 +30,7 @@ Canvas Structure (3D + Orthographic camera)
 - Use canvas containing frame for Symbol Art
 - Drop-down menu with action icons (project settings, helper image mode, audio settings, help)
 - Action bar with mode-specific actions
+- Button to change tap interaction mode
 - History state buttons (undo, redo)
 ## FEATURE SET
 - Start new Symbol Art
