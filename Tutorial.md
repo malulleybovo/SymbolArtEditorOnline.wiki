@@ -26,6 +26,7 @@ Tap the **plus** button to enable/disable symbol addition.
 With symbol addition enabled, tap anywhere in the editor and hold your tap a bit.
 <br>A new symbol layer will spawn where you tapped, which you can then drag and drop to add it to your Symbol Art.
 <br>Tap your newly added symbol layer to select it for further editing.
+<br>Use **up/down arrow keys** to navigate through the layers
 <br>Note that Symbol Arts have a maximum number of symbols and containers. Adding anything that would exceed that limit will be ignored.
 
 <img src="https://github.com/malulleybovo/SymbolArtEditorOnline/blob/master/documentation/walkthrough/layerModeNorthEastButton.png" width="200" height="200" />
