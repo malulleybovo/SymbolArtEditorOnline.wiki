@@ -141,6 +141,7 @@ A container is displayed as a horizontal plane in the **side view mode**.
 
 Layers (symbols and containers) can be moved around in **side view mode** by tapping on and holding a layer to begin moving, then dragging and dropping the selection to the new location.
 <br>Note that container nesting (container inside another container) has a hidden limitation of five nesting layers. If moving the selection would break this limit, the action will be ignored.
+<br>Note that holding **shift key** drastically reduces the wait time for all tap&hold functionality in the application. The same can be done by tapping the **circular dot button** in the top left menu.
 
 <img src="https://github.com/malulleybovo/SymbolArtEditorOnline/blob/master/documentation/walkthrough/symbolControls.png" width="200" height="200" />
 
