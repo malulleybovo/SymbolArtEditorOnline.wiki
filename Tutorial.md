@@ -41,6 +41,7 @@ With container addition enabled, tap anywhere in the editor, hold your tap for a
 <br>Once you stop holding your tap, everything in the selection zone will be added into a new container.
 <br>You can use this new container to organize you Symbol Art, change position/color/shape of many symbols in one go, and more.
 <br>Note that container nesting (container inside another container) has a hidden limitation of five nesting layers. If creating a new container in the selection would break this limit, the action will be ignored.
+<br>Note that holding **shift key** drastically reduces the wait time for all tap&hold functionality in the application. The same can be done by tapping the **circular dot button** in the top left menu.
 
 <img src="https://github.com/malulleybovo/SymbolArtEditorOnline/blob/master/documentation/walkthrough/layerModeEastButton.png" width="200" height="200" />
 
